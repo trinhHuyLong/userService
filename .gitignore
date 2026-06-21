@@ -1,0 +1,13 @@
+# Bỏ qua thư viện khổng lồ của Node
+node_modules/
+
+# Bỏ qua file môi trường chứa MONGO_URI và JWT_SECRET
+.env
+
+# Bỏ qua file log lỗi tự sinh của NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Bỏ qua hệ điều hành (Nếu dùng Mac)
+.DS_Store
